@@ -87,3 +87,5 @@ dotnet build src/GeminiLauncher.csproj -c Release
 ```
 
 This works on Windows, macOS or Linux (it targets `net48` with `EnableWindowsTargeting`).
+
+Made with the collaborative efforts from Claude AI
