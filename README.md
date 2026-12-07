@@ -1,5 +1,4 @@
 # Google Windows Assistant
-Originally "Gemini Launcher"
 
 A lightweight replacement for the Windows Start menu and search (Bing). Tap the **Windows key** or click **Start** on the taskbar, start typing, and you get:
 
@@ -21,7 +20,7 @@ It looks like Windows 11: it slides up from behind the taskbar like Start, with 
 
 ## Install
 
-1. Download `GeminiLauncher.exe`. It's a single ~260 KB file and needs nothing else (it uses .NET Framework 4.8, which is built into Windows 10/11).
+1. Download `GoogleWindowsAssistant.exe`. It's a single ~260 KB file and needs nothing else (it uses .NET Framework 4.8, which is built into Windows 10/11).
 2. Run it and click **Install**. It installs for your account only, so no admin rights are needed. It goes to `%LOCALAPPDATA%\Programs\GeminiLauncher`, adds a Start menu entry, registers in **Settings → Apps** for uninstalling, and starts with Windows.
    - Windows SmartScreen may warn you because the file isn't code-signed. Click **More info → Run anyway**.
 3. Paste your Gemini API key in Settings. You can get a free one at [Google AI Studio](https://aistudio.google.com/apikey). The key is encrypted with Windows DPAPI, so only your Windows account can read it.
@@ -41,29 +40,10 @@ You can still open the **native Start menu** at any time: press **Ctrl+Esc**, **
 
 **Admin apps:** Windows doesn't let normal apps see keys you press while an app running as administrator is focused, such as Task Manager. If you want the Windows key to work there too, turn on **Also work over admin apps**. It creates a sign-in task with admin rights, after one UAC prompt. Apps you launch from the launcher still run with normal rights.
 
-## Keyboard
-
-| Key | Action |
-|---|---|
-| Type | Search everything |
-| ↑ / ↓, PgUp / PgDn | Move selection |
-| Enter | Open the selected item. On a Google suggestion it asks Gemini, and pressing Enter again on a finished answer opens Google. |
-| Tab / → | Accept the autocomplete |
-| Ctrl+Enter | Open the query in Google in your browser |
-| Ctrl+Shift+Enter | Run as administrator |
-| Alt+Enter | Open file location |
-| Ctrl+P | Pin or unpin the selected item |
-| Alt+Shift+← / → | Move the focused pin (same as Windows 11 Start) |
-| Del | Remove the focused suggestion, or unpin the focused pin |
-| Shift+Del | Remove the selected Google suggestion while typing |
-| Menu key / right-click | More actions |
-| Ctrl+, | Settings |
-| Esc | Clear, then close |
-
 ## Gemini settings
 
-- **Model**: `gemini-3.5-flash-lite` by default, because it's the fastest. `gemini-3.8-flash` gives richer answers. You can type any model name.
-- **Thinking level**: Medium by default (Minimal / Low / Medium / High / Model default). On Gemini 2.5 models it's converted to a thinking budget.
+- **Model**: Gemini Live 4 by default, because it's the fastest. Gemma 4 31B IT gives richer answers. You can type any model name.
+- **Thinking level**: Medium by default (Minimal / Low / Medium / High / Model default). On Gemini Live 4 models it's converted to a thinking budget.
 - **Grounding tools**: Google Search, Google Maps and URL context are all on and sent together. If a model rejects a combination, the launcher retries without the conflicting tool, and the **Test** button tells you exactly what your model accepted.
   - Google Maps places appear as chips labelled with the place name and "Google Maps", linking to the place.
   - **Use my location for Google Maps** is off by default. Turn it on to send your approximate location (about 100 m) with requests, so "near me" questions work.
