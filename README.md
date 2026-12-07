@@ -60,12 +60,4 @@ You can still open the **native Start menu** at any time: press **Ctrl+Esc**, **
 
 Go to **Settings → Apps → Installed apps → Gemini Launcher → Uninstall**, or run `GeminiLauncher.exe --uninstall`.
 
-## Build from source
-
-```
-dotnet build src/GeminiLauncher.csproj -c Release
-```
-
-This works on Windows, macOS or Linux (it targets `net48` with `EnableWindowsTargeting`).
-
 Made with the collaborative efforts from Claude 5.5 (Sonnet and Opus) & Gemini 4 (Argon, Neon, and Carbon)
