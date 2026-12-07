@@ -1,6 +1,6 @@
 # Google Windows Assistant
 
-A lightweight replacement for the Windows Start menu and search (Bing). Tap the **Windows key** or click **Start** on the taskbar, start typing, and you get:
+A lightweight replacement for the Windows Start menu and Windows default search engine (Bing). Tap the **Windows key** or click **Start** on the taskbar, start typing, and you get:
 
 - **Google autocomplete** as you type, with inline ghost completion (press **Tab** or **→** to accept)
 - **Gemini answers** grounded in **Google Search**, with the **URL context** tool turned on. Paste a link and Gemini reads and summarizes the page.
@@ -68,4 +68,4 @@ dotnet build src/GeminiLauncher.csproj -c Release
 
 This works on Windows, macOS or Linux (it targets `net48` with `EnableWindowsTargeting`).
 
-Made with the collaborative efforts from Claude AI
+Made with the collaborative efforts from Claude 5.5 (Sonnet and Opus) & Gemini 4 (Argon, Neon, and Carbon)
